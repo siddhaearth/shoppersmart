@@ -1,0 +1,49 @@
+.navbar {
+  background-color: #ffffff !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+  }
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .nav-link {
+    margin-right: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    color: coral;
+  }
+
+.dropdown-menu {
+  max-height: 400px; /* Adjust this as needed */
+  overflow: hidden; /* Hide the outer scroll bar */
+  padding: 0; /* Remove default padding to avoid issues with overflow */
+}
+
+/* Make the category container scrollable */
+.dropdown-category-container {
+  max-height: 300px; /* Adjust this based on the height of the dropdown-menu */
+  overflow-y: auto;
+  padding: 10px; /* Add padding if needed */
+}
+
+/* Search input field styling */
+.form-control {
+  margin: 10px;
+  width: calc(100% - 20px); /* Adjusting width based on padding */
+}
+
+.dropdown-item {
+  white-space: nowrap;
+}
+
+
+.form-control {
+  width: 100%;
+}

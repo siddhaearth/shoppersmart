@@ -1,0 +1,40 @@
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .my-5 {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+  }
+  
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-title{
+
+    font-weight: bold;
+  }
+  
+ .card{
+
+    font-family: 'Poppins', sans-serif;
+ }
+ .btn-primary, .btn-secondary {
+    border-radius: 20px;
+    font-weight: bold;
+  }
+  
+  .btn-outline-info {
+    color: #4682B4;
+    border-radius: 20px;
+    border-color: #4682B4;
+  }
+
+  

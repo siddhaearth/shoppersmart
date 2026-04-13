@@ -1,0 +1,45 @@
+<div *ngIf="isLoading" class="text-center my-5">
+  <div class="spinner-border text-primary" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+  <p>Loading Our Products...</p>
+</div>
+
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-lg-4 col-md-6 col-sm-12" *ngFor="let product of products">
+      <div class="card mb-4 shadow-sm">
+        <img [src]="product.thumbnail" class="card-img-top" alt="{{ product.title }}" style="height: 200px; object-fit: contain;">
+       
+        <div class="card-body">
+          <h5 class="card-title" >{{ product.title }}</h5>
+          <p class="card-text">
+            Price: ${{ product.price }} <br>
+            Rating: 
+            <span class="text-warning">
+              <ng-container *ngFor="let star of stars; let i = index">
+                <i class="bi" [ngClass]="{
+                    'bi-star-fill': i < product.rating,
+                    'bi-star': i >= product.rating
+                  }"></i>
+              </ng-container>
+            </span>
+          </p>
+          <div class="d-flex justify-content-between">
+            <button class="btn btn-primary btn-sm" style="background-color: #4682B4; border-color: #4682B4;">Buy Now</button>
+            <button class="btn btn-secondary btn-sm" style="background-color: #FF6347; border-color: #FF6347;">
+              <i class="bi bi-cart"></i> Add to Cart
+            </button>
+            <button class="btn btn-outline-info btn-sm" [routerLink]="['/products', product.id]" >
+              <i class="bi bi-eye"></i> View Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="!isLoading && products.length === 0" class="text-center my-5">
+  <p>No products found </p>
+</div>

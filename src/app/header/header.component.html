@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" routerLink="/"> <span style="color: coral;">Shopper</span>
+        <span style="color: #4682B4;">Mart</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/products">Products</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Categories
+            </a>
+            <div class="dropdown-menu p-3" aria-labelledby="categoriesDropdown">
+              <input type="text" class="form-control mb-3" placeholder="Search category" [(ngModel)]="searchTerm">
+              <div class="dropdown-category-container">
+                <a class="dropdown-item" *ngFor="let category of filteredCategories()" (click)="viewCategoryProducts(category.slug)">
+                  {{ category.name }}
+                </a>
+              </div>
+            </div>
+          </li>
+       
+        </ul>
+        <div class="d-flex ms-auto">
+          <button class="btn btn-outline-primary me-2" routerLink="/login">Login</button>
+          <button class="btn btn-primary" routerLink="/register">Register</button>
+        
+        </div>
+      </div>
+    </div>
+  </nav>
+  
